@@ -1,0 +1,10 @@
+variable,n_missing,pct_missing,n_complete
+Idade,0,0.0,290
+SEXO,0,0.0,290
+Você é:,0,0.0,290
+Ano de formatura da graduação de Medicina,0,0.0,290
+Ano de titulação como especialista em Pediatria,0,0.0,290
+Você atua principalmente em quais áreas (escolha até 3 opções),0,0.0,290
+"Qual é a idade média do lactente que as mães introduzem outros líquidos ou leite, segundo sua prática",0,0.0,290
+"1.     Qual é a causa mais frequente do desmame precoce, na sua prática clínica? (escolha até três opções)",0,0.0,290
+Qual o(s) tema(s) que desejaria que fosse discutido(s) em eventos e palestras sobre o aleitamento materno.,90,31.03,200
